@@ -3,7 +3,6 @@
     padding:0;
     box-sizing:border-box;
     font-family:'Poppins', sans-serif;
-    background-color: yellow;
 }
 
 body{
@@ -13,7 +12,7 @@ body{
 
 .header{
     height:100vh;
-    background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover no-repeat;
+    background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
     color:white;
     position:relative;
 }
@@ -54,12 +53,14 @@ body{
     margin:15px 0;
 }
 
-.hero button{
+.hero button:hover{
     padding:12px 25px;
     background:#2f6f3e;
     border:none;
     color:white;
     border-radius:6px;
+    cursor: pointer;
+        transition: 700ms;
 }
 
 .socials{
@@ -91,13 +92,15 @@ body{
     max-width:400px;
 }
 
-.text button{
+.text button:hover{
     margin-top:20px;
     padding:10px 20px;
     background:#2f6f3e;
     color:white;
     border:none;
     border-radius:5px;
+    cursor: pointer;
+    transition: 700ms;
 }
 
 
